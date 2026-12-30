@@ -2,7 +2,7 @@
 
 <img src="docs/banner.svg" alt="corpuscle — A tiny cell of a TUI." width="100%">
 
-[![version](https://img.shields.io/badge/version-0.1.0-e11d48?style=flat-square)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.2.0-e11d48?style=flat-square)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-e11d48?style=flat-square)](LICENSE)
 [![language](https://img.shields.io/badge/language-Blood-e11d48?style=flat-square)](https://github.com/anomalyco/blood)
 [![tests](https://img.shields.io/badge/tests-passing-2ea043?style=flat-square)](#tests)
@@ -22,7 +22,7 @@ The smallest terminal app in [Blood](https://github.com/anomalyco/blood): a coun
 
 - Draws `Count: N`, an **Add one** button, and a hint line using `tui.View<Msg>`.
 - `update` handles the `.Add` message and returns `.Redraw`.
-- Enter adds one; `q` quits.
+- Enter adds one; `Name:` accepts typed input; Ctrl+Q quits.
 - `tui.TestApp` drives the same `draw` and `update` functions in a test with no terminal attached.
 
 ## Build and run
@@ -37,7 +37,7 @@ blood build          # produces ./blood_tui
 ./blood_tui
 ```
 
-Keys: Enter adds one. `q` quits.
+Keys: Enter adds one. Ctrl+Q quits.
 
 ## Tests
 
@@ -48,7 +48,7 @@ $ blood check
 ok: check
 
 $ blood test
-ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0
+ok listed=0 picked=2 executed=2 passed=2 failed=0 skipped=0 refused=0
 
 $ blood build
 ok: built blood_tui.main -> blood_tui
@@ -73,7 +73,7 @@ The screenshot was captured through a pty on Mr.32: `blood_tui` was started, Ent
 - **Issues and questions:** open an [issue](https://github.com/Mr-Process/corpuscle/issues).
 - **Contributing:** fork the repo, work on a branch, run `blood check` and `blood test`, and open a pull request.
 - **Maintainer:** NovaTerra Ventures LLC ([Mr-Process](https://github.com/Mr-Process)).
-- **Status:** v0.1.0, built on Blood 0.0.26. Blood is pre-alpha, so expect the language to move before 1.0.
+- **Status:** v0.2.0, built on Blood 0.0.26. Blood is pre-alpha, so expect the language to move before 1.0.
 
 ## License
 
