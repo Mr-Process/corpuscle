@@ -1,0 +1,12 @@
+// Copyright (c) 2026 NovaTerra Ventures LLC
+// SPDX-License-Identifier: MIT
+
+Package {
+    name: "blood_tui_cli"
+    entry: "blood_tui_cli.main"
+    ffi: Ffi {}
+    deps: [
+        Dep { name: "terminal", source: .Blood, caps: [.Env], allow_ffi: true }
+        Dep { name: "blood_tui", caps: [.Env], allow_ffi: true }
+    ]
+}

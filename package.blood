@@ -4,13 +4,11 @@
 /// `blood-tui`: the smallest terminal demo — the pkg/tui README counter app.
 Package {
     name: "blood_tui"
-    version: "0.1.0"
-    entry: "blood_tui.main"
+    version: "0.3.0"
     ffi: Ffi {}
     deps: [
         Dep { name: "tui", source: .Blood, caps: [.Env], allow_ffi: true }
         Dep { name: "terminal", source: .Blood, caps: [.Env], allow_ffi: true }
         Dep { name: "ui.tokens", source: .Blood }
     ]
-    grants: []
 }
