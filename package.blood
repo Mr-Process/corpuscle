@@ -1,0 +1,16 @@
+// Copyright (c) 2026 NovaTerra Ventures LLC
+// SPDX-License-Identifier: MIT
+
+/// `blood-tui`: the smallest terminal demo — the pkg/tui README counter app.
+Package {
+    name: "blood_tui"
+    version: "0.1.0"
+    entry: "blood_tui.main"
+    ffi: Ffi {}
+    deps: [
+        Dep { name: "tui", source: .Blood, caps: [.Env], allow_ffi: true }
+        Dep { name: "terminal", source: .Blood, caps: [.Env], allow_ffi: true }
+        Dep { name: "ui.tokens", source: .Blood }
+    ]
+    grants: []
+}
